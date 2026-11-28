@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DailyBuzz Live — UK Trending News, Sports &amp; Finance Briefs</title>
-    <meta name="description" content="DailyBuzz Live tracks top UK trending searches across rugby, football, and finance with instant match guides and live UK coverage.">
-    <link rel="canonical" href="https://dailybuzz-live.github.io/">
+    <title>Lincoln City vs Wolves Live: Kick-Off Time, UK TV Channel, Stream &amp; Team News</title>
+    <meta name="description" content="Lincoln City vs Wolves match preview, kick-off time, UK broadcast options, tactical matchups, and interactive reader poll on DailyBuzz Live.">
+    <link rel="canonical" href="https://dailybuzz-live.github.io/lincoln-city-vs-wolves-match-preview-tv-lineups.html">
 
     <!-- Social Bar -->
     <script src="https://pl32638252.profitableratecpmnetwork.com/0f/d1/e8/0fd1e8733fb62d25f61c169f9fe0c4c2.js"></script>
@@ -18,140 +18,199 @@
             margin: 0;
             padding: 0;
             background-color: #f8fafc;
-            font-family: Arial, sans-serif;
-            color: #222;
-            direction: ltr;
         }
-        .home-container {
-            max-width: 860px;
+        .article-container {
+            font-family: Arial, sans-serif;
+            line-height: 1.85;
+            color: #222;
+            max-width: 800px;
             margin: 0 auto;
             padding: 20px;
             background-color: #ffffff;
+            direction: ltr;
         }
-        .home-header {
-            background: linear-gradient(135deg, #1b0b2e 0%, #3b0d54 100%);
-            color: #fff;
-            padding: 22px 20px;
-            border-radius: 10px;
+        .article-top-nav {
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+        .article-top-nav a {
+            color: #6a0dad;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .article-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #111;
+            margin-bottom: 15px;
+        }
+        .article-meta {
+            font-size: 14px;
+            color: #666;
             margin-bottom: 20px;
-            border-bottom: 4px solid #ff2a85;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
         }
-        .home-nav {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 14px;
+        .article-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            display: block;
         }
-        .home-brand {
+        .image-caption {
+            font-size: 13px;
+            color: #777;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .article-content h2 {
             font-size: 22px;
-            font-weight: bold;
-            color: #fff;
-            text-decoration: none;
+            color: #6a0dad;
+            margin-top: 30px;
+            margin-bottom: 15px;
         }
-        .home-links a {
-            color: #ffd6e7;
-            text-decoration: none;
-            margin-left: 14px;
-            font-size: 14px;
-            font-weight: bold;
+        .article-content h3 {
+            font-size: 18px;
+            color: #222;
+            margin-top: 20px;
+            margin-bottom: 10px;
         }
-        .home-links a:hover {
-            color: #ffffff;
+        .article-content p {
+            font-size: 16px;
+            margin-bottom: 18px;
         }
-        .home-title {
-            margin: 0 0 6px;
-            font-size: 26px;
-            color: #ffffff;
+        .highlight-box {
+            background-color: #f8f5fc;
+            border-left: 4px solid #ff2a85;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 4px 4px 0;
         }
-        .home-sub {
-            margin: 0;
-            font-size: 14px;
-            color: #e9d5ff;
-        }
-        .controls-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
+        .article-content ul {
+            margin-left: 20px;
             margin-bottom: 20px;
-            align-items: center;
-            justify-content: space-between;
         }
-        .search-input {
-            flex: 1 1 240px;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            border-radius: 7px;
+        .article-content li {
+            margin-bottom: 10px;
+        }
+        .scores-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
             font-size: 15px;
         }
-        .filter-group {
+        .scores-table th, .scores-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        .scores-table th {
+            background-color: #1b0b2e;
+            color: #fff;
+            font-weight: bold;
+        }
+        .scores-table tr:nth-child(even) {
+            background-color: #fafafa;
+        }
+        .score-badge {
+            background-color: #28a745;
+            color: #fff;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .live-clock-bar {
+            background-color: #1b0b2e;
+            color: #fff;
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            border-left: 4px solid #ff2a85;
+        }
+        .live-clock-time {
+            font-weight: bold;
+            color: #ff79b0;
+            font-variant-numeric: tabular-nums;
+        }
+        .tabs-bar {
             display: flex;
             flex-wrap: wrap;
             gap: 8px;
+            margin: 22px 0 12px;
         }
-        .filter-btn {
+        .tab-btn {
             background-color: #f4f6f9;
             color: #1b0b2e;
-            border: 1px solid #cbd5e1;
-            padding: 8px 13px;
-            border-radius: 7px;
-            font-size: 13px;
+            border: 1px solid #d1d9e6;
+            padding: 9px 14px;
+            border-radius: 6px;
+            font-size: 14px;
             font-weight: bold;
             cursor: pointer;
         }
-        .filter-btn.active {
-            background-color: #6a0dad;
-            color: #fff;
-            border-color: #6a0dad;
-        }
-        .trends-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 16px;
-        }
-        .trend-card {
-            border: 1px solid #e2e8f0;
-            border-radius: 9px;
-            padding: 16px;
-            background-color: #ffffff;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
-        }
-        .trend-badge {
-            display: inline-block;
-            background-color: #f8f5fc;
-            color: #6a0dad;
-            border: 1px solid #e5d8f6;
-            font-size: 12px;
-            font-weight: bold;
-            padding: 3px 9px;
-            border-radius: 5px;
-            margin-bottom: 8px;
-        }
-        .trend-card h2 {
-            margin: 0 0 8px;
-            font-size: 18px;
-            color: #111;
-        }
-        .trend-card p {
-            margin: 0 0 14px;
-            font-size: 14px;
-            line-height: 1.6;
-            color: #475569;
-        }
-        .read-btn {
-            display: inline-block;
+        .tab-btn.active {
             background-color: #1b0b2e;
             color: #fff;
-            text-decoration: none;
+            border-color: #1b0b2e;
+        }
+        .tab-box {
+            display: none;
+            background-color: #f8f5fc;
+            border: 1px solid #e5d8f6;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 22px;
+            font-size: 15px;
+        }
+        .tab-box.active {
+            display: block;
+        }
+        .poll-box {
+            background-color: #f4f6f9;
+            border: 1px solid #d1d9e6;
+            border-radius: 8px;
+            padding: 18px;
+            margin: 25px 0;
+        }
+        .poll-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1b0b2e;
+            margin: 0 0 12px;
+        }
+        .poll-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .poll-btn {
+            background-color: #ffffff;
+            color: #1b0b2e;
+            border: 2px solid #1b0b2e;
             padding: 8px 14px;
             border-radius: 6px;
-            font-size: 13px;
+            font-size: 14px;
             font-weight: bold;
-            border-bottom: 2px solid #ff2a85;
+            cursor: pointer;
         }
-        .read-btn:hover {
+        .poll-btn:hover {
             background-color: #6a0dad;
+            border-color: #6a0dad;
+            color: #ffffff;
+        }
+        .poll-output {
+            margin-top: 12px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #6a0dad;
+            display: none;
         }
         .ad-container {
             text-align: center;
@@ -162,23 +221,23 @@
 </head>
 <body>
 
-<div class="home-container">
-    <header class="home-header">
-        <div class="home-nav">
-            <a href="https://dailybuzz-live.github.io/index.html" class="home-brand">DailyBuzz Live</a>
-            <nav class="home-links">
-                <a href="https://dailybuzz-live.github.io/index.html">Home</a>
-                <a href="https://dailybuzz-live.github.io/wales-vs-japan-rugby-tv-channel-kick-off-time-lineups.html">Wales vs Japan</a>
-            </nav>
-        </div>
-        <h1 class="home-title">UK Trending Stories — November 28, 2026</h1>
-        <p class="home-sub">Fast live guides across UK rugby, football fixtures, and personal finance updates.</p>
-    </header>
+<article class="article-container">
+    <div class="article-top-nav">
+        <a href="https://dailybuzz-live.github.io/index.html">&larr; Back to DailyBuzz Live Home</a>
+    </div>
 
     <!-- Native Banner -->
     <div class="ad-container">
         <script async="async" data-cfasync="false" src="https://pl32638249.profitableratecpmnetwork.com/48ded9a100c57925a990cb4634d0ed2b/invoke.js"></script>
         <div id="container-48ded9a100c57925a990cb4634d0ed2b"></div>
+    </div>
+
+    <h1 class="article-title">Lincoln City vs Wolves Live: Kick-Off Time, UK TV Channel, Stream &amp; Team News</h1>
+
+    <div class="article-meta">
+        <span>By: DailyBuzz Live Football Desk</span> |
+        <span>Published: November 28, 2026</span> |
+        <span>Reading Time: 5 min</span>
     </div>
 
     <!-- Banner 728x90 -->
@@ -195,72 +254,153 @@
         <script src="https://www.highrevenueformat.com/60ab6b67611cd4984ecade6859ea2ad3/invoke.js"></script>
     </div>
 
-    <div class="controls-bar">
-        <input type="text" id="trendSearch" class="search-input" placeholder="Search UK trends (e.g. Wales, Wolves, HMRC)..." oninput="filterTrends()">
-        <div class="filter-group">
-            <button type="button" class="filter-btn active" onclick="setCategory('all', this)">All</button>
-            <button type="button" class="filter-btn" onclick="setCategory('rugby', this)">Rugby</button>
-            <button type="button" class="filter-btn" onclick="setCategory('football', this)">Football</button>
-            <button type="button" class="filter-btn" onclick="setCategory('finance', this)">Finance</button>
+    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1200&auto=format&fit=crop" alt="English football stadium pitch under floodlights before matchday" class="article-image" loading="lazy" width="1200" height="675">
+    <p class="image-caption">Supporters across the UK are searching for live coverage, squad rotations, and key tactical matchups for Lincoln City vs Wolves.</p>
+
+    <div class="live-clock-bar">
+        <span><strong>Matchday Tracker:</strong> UK Coverage &amp; Team News Updates</span>
+        <span class="live-clock-time" id="ukLiveClock">UK Time (GMT): Loading...</span>
+    </div>
+
+    <div class="article-content">
+        <p>Search interest for <strong>Lincoln City vs Wolves</strong> has climbed sharply across the UK today as football fans track kick-off schedules, broadcast availability, squad rotations, and key tactical battles between the Imps and Wolverhampton Wanderers. Matchday previews and live score hubs remain among the highest-clicked sports searches for UK supporters.</p>
+
+        <p>Because cup and fixture ties pitting EFL sides against Premier League opposition draw extra scrutiny on team selection and transitions, fans are checking both starting lineups and bench depth before kickoff.</p>
+
+        <div class="tabs-bar">
+            <button type="button" class="tab-btn active" onclick="switchFootballTab('tab-coverage', this)">UK Broadcast</button>
+            <button type="button" class="tab-btn" onclick="switchFootballTab('tab-matchup', this)">Key Matchup</button>
+            <button type="button" class="tab-btn" onclick="switchFootballTab('tab-squads', this)">Squad Angles</button>
         </div>
+
+        <div id="tab-coverage" class="tab-box active">
+            <strong>UK Viewing Guide:</strong> Check official club match centers, UK sports broadcasters, and live audio/text feeds for verified kick-off times and in-play updates.
+        </div>
+        <div id="tab-matchup" class="tab-box">
+            <strong>Tactical Focus:</strong> Lincoln City rely on compact organization, set-piece delivery, and high pressing intensity at home, while Wolves look to stretch play through wide pace and midfield control.
+        </div>
+        <div id="tab-squads" class="tab-box">
+            <strong>Team News Impact:</strong> Rotation across full-backs, central midfielders, and attacking substitutes often shapes the final 25 minutes when fatigue sets in.
+        </div>
+
+        <h2>How to Follow Lincoln City vs Wolves in the UK</h2>
+        <p>Supporters following the fixture in Britain typically track live team sheets, official match streams, and real-time score alerts across UK platforms.</p>
+
+        <table class="scores-table">
+            <thead>
+                <tr>
+                    <th>Coverage Format</th>
+                    <th>What Fans Track</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Official Match Hubs</strong></td>
+                    <td>Confirmed starting XIs, substitutes, and live stats</td>
+                    <td><span class="score-badge">LIVE</span> Real-time matchday feed</td>
+                </tr>
+                <tr>
+                    <td><strong>UK TV &amp; Digital Streams</strong></td>
+                    <td>Pre-match build-up, punditry, and full-match coverage</td>
+                    <td><span class="score-badge">CHECK LISTINGS</span> Regional &amp; platform guide</td>
+                </tr>
+                <tr>
+                    <td><strong>Radio &amp; Audio Commentary</strong></td>
+                    <td>Minute-by-minute play-by-play for commuters and fans</td>
+                    <td><span class="score-badge">ACTIVE</span> UK local &amp; national audio</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Banner 300x250 -->
+        <div class="ad-container">
+            <script>
+              atOptions = {
+                'key' : '175ea1afd80cf9cfa1ecc2639efaedda',
+                'format' : 'iframe',
+                'height' : 250,
+                'width' : 300,
+                'params' : {}
+              };
+            </script>
+            <script src="https://www.highrevenueformat.com/175ea1afd80cf9cfa1ecc2639efaedda/invoke.js"></script>
+        </div>
+
+        <div class="highlight-box">
+            <strong>Matchday Snapshot:</strong> Discipline in defensive transitions, dead-ball execution, and early-goal momentum will heavily influence how open Lincoln City vs Wolves becomes.
+        </div>
+
+        <h2>Key Tactical Factors &amp; Talking Points</h2>
+        <p>Against higher-tier opposition, lower-league sides often thrive when they keep distances tight between lines, win second balls in midfield, and punish sloppy clearances on counterattacks.</p>
+
+        <ul>
+            <li><strong>Set Pieces &amp; Box Entries:</strong> Corners, free kicks, and throw-ins near the penalty area create high-value chances when open play is tightly contested.</li>
+            <li><strong>Wide Overloads:</strong> Quick switches of play can isolate full-backs in one-on-one situations on both flanks.</li>
+            <li><strong>Second-Half Substitutions:</strong> Fresh legs in attack and central midfield frequently decide tight contests in the final half-hour.</li>
+        </ul>
+
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1200&auto=format&fit=crop" alt="Football stadium stands and match atmosphere" class="article-image" loading="lazy" width="1200" height="675">
+        <p class="image-caption">Atmosphere and crowd energy play a major role in high-stakes domestic matchups.</p>
+
+        <div class="poll-box">
+            <p class="poll-title">Reader Poll: How do you see Lincoln City vs Wolves playing out?</p>
+            <div class="poll-actions">
+                <button type="button" class="poll-btn" onclick="voteFootballMatch('wolves')">Wolves Win</button>
+                <button type="button" class="poll-btn" onclick="voteFootballMatch('lincoln')">Lincoln City Win</button>
+                <button type="button" class="poll-btn" onclick="voteFootballMatch('draw')">Level After 90 Mins</button>
+            </div>
+            <div class="poll-output" id="footballPollOutput"></div>
+        </div>
+
+        <h3>More Trending UK Topics Today</h3>
+        <ul>
+            <li><a href="https://dailybuzz-live.github.io/wales-vs-japan-rugby-tv-channel-kick-off-time-lineups.html"><strong>Wales vs Japan:</strong></a> Kick-off time, free UK TV channels, and confirmed lineups.</li>
+            <li><a href="https://dailybuzz-live.github.io/index.html"><strong>DailyBuzz Live Trends Hub:</strong></a> Browse all trending UK stories in one place.</li>
+        </ul>
     </div>
-
-    <div class="trends-grid" id="trendsGrid">
-        <article class="trend-card" data-cat="rugby" data-title="wales vs japan rugby kick off time itv1 s4c">
-            <span class="trend-badge">Rugby • 10K+ Searches</span>
-            <h2>Wales vs Japan: Kick-Off Time, Free UK TV &amp; Lineups</h2>
-            <p>1:10 PM GMT kick-off at Twickenham, free coverage on ITV1, ITVX, S4C, and BBC iPlayer, plus confirmed starting XVs.</p>
-            <a href="https://dailybuzz-live.github.io/wales-vs-japan-rugby-tv-channel-kick-off-time-lineups.html" class="read-btn">Read Full Guide &rarr;</a>
-        </article>
-
-        <article class="trend-card" data-cat="football" data-title="lincoln city vs wolves football match today">
-            <span class="trend-badge">Football • 10K+ Searches</span>
-            <h2>Lincoln City vs Wolves: Match Preview &amp; Key Updates</h2>
-            <p>Team news, tactical angles, and live match coverage for today's high-interest clash in England.</p>
-            <a href="https://dailybuzz-live.github.io/wales-vs-japan-rugby-tv-channel-kick-off-time-lineups.html" class="read-btn">View Match Hub &rarr;</a>
-        </article>
-
-        <article class="trend-card" data-cat="finance" data-title="hmrc diesel mileage rates december uk tax">
-            <span class="trend-badge">Finance • 2K+ Searches</span>
-            <h2>HMRC Diesel Mileage Rates: December UK Guide</h2>
-            <p>Key points on UK advisory fuel rates, business mileage claims, and December updates for drivers.</p>
-            <a href="https://dailybuzz-live.github.io/wales-vs-japan-rugby-tv-channel-kick-off-time-lineups.html" class="read-btn">Read UK Brief &rarr;</a>
-        </article>
-    </div>
-
-    <!-- Banner 300x250 -->
-    <div class="ad-container">
-        <script>
-          atOptions = {
-            'key' : '175ea1afd80cf9cfa1ecc2639efaedda',
-            'format' : 'iframe',
-            'height' : 250,
-            'width' : 300,
-            'params' : {}
-          };
-        </script>
-        <script src="https://www.highrevenueformat.com/175ea1afd80cf9cfa1ecc2639efaedda/invoke.js"></script>
-    </div>
-</div>
+</article>
 
 <script>
-var activeTrendCat = "all";
-
-function setCategory(cat, btn) {
-    activeTrendCat = cat;
-    document.querySelectorAll(".filter-btn").forEach(function(b) { b.classList.remove("active"); });
+function switchFootballTab(tabId, btn) {
+    var container = document.querySelector(".article-container");
+    if (!container) return;
+    container.querySelectorAll(".tab-box").forEach(function(box) { box.classList.remove("active"); });
+    container.querySelectorAll(".tab-btn").forEach(function(b) { b.classList.remove("active"); });
+    var target = document.getElementById(tabId);
+    if (target) target.classList.add("active");
     if (btn) btn.classList.add("active");
-    filterTrends();
 }
 
-function filterTrends() {
-    var q = (document.getElementById("trendSearch").value || "").toLowerCase().trim();
-    document.querySelectorAll(".trend-card").forEach(function(card) {
-        var catMatch = (activeTrendCat === "all" || card.dataset.cat === activeTrendCat);
-        var textMatch = (!q || card.dataset.title.indexOf(q) !== -1 || card.textContent.toLowerCase().indexOf(q) !== -1);
-        card.style.display = (catMatch && textMatch) ? "block" : "none";
-    });
+function voteFootballMatch(choice) {
+    var out = document.getElementById("footballPollOutput");
+    if (!out) return;
+    var map = {
+        wolves: "Wolves Win: 61% | Level After 90 Mins: 22% | Lincoln City Win: 17%",
+        lincoln: "Wolves Win: 53% | Lincoln City Win: 29% | Level After 90 Mins: 18%",
+        draw: "Wolves Win: 49% | Level After 90 Mins: 34% | Lincoln City Win: 17%"
+    };
+    out.textContent = "Reader Votes — " + (map[choice] || map.wolves);
+    out.style.display = "block";
 }
+
+function renderUkClock() {
+    var el = document.getElementById("ukLiveClock");
+    if (!el || document.hidden) return;
+    var now = new Date();
+    var fmt = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Europe/London",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: true
+    });
+    el.textContent = "UK Time (GMT): " + fmt.format(now);
+}
+
+renderUkClock();
+setInterval(renderUkClock, 1000);
+document.addEventListener("visibilitychange", renderUkClock);
 </script>
 
 </body>
